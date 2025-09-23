@@ -1,8 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Smart Curriculum & Attendance App
+
+This is a Next.js project for a Smart Curriculum & Attendance management system with role-based access control.
 
 ## Getting Started
 
-First, run the development server:
+First, install the required dependencies:
+
+```bash
+npm install
+```
+
+Then install additional required packages:
+
+```bash
+npm install next-auth @tanstack/react-query
+```
+
+After installing dependencies, run the development server:
 
 ```bash
 npm run dev
