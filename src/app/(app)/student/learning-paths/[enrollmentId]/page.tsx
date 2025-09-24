@@ -1,14 +1,11 @@
+import LearningPathDetail from '@/components/features/student/learning-paths/LearningPathDetail';
+
 interface LearningPathDetailProps {
   params: {
     enrollmentId: string;
   };
 }
 
-export default function LearningPathDetail({ params }: LearningPathDetailProps) {
-  return (
-    <div>
-      <h1>Learning Path Detail</h1>
-      <p>Learning path detail for enrollment ID: {params.enrollmentId}</p>
-    </div>
-  );
+export default function LearningPathDetailPage({ params }: LearningPathDetailProps) {
+  return <LearningPathDetail enrollmentId={params.enrollmentId} />;
 }

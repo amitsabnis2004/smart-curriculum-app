@@ -1,8 +1,9 @@
+import RecommendationsPanel from '@/components/features/student/recommendations/RecommendationsPanel';
+
 export default function StudentRecommendations() {
   return (
-    <div>
-      <h1>Recommendations</h1>
-      <p>Student recommendations will be implemented here</p>
+    <div className="container mx-auto px-4 py-6">
+      <RecommendationsPanel />
     </div>
   );
 }

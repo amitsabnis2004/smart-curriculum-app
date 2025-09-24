@@ -1,8 +1,9 @@
+import LearningPathGenerator from '@/components/features/student/learning-paths/LearningPathGenerator';
+
 export default function StudentLearningPaths() {
   return (
-    <div>
-      <h1>Learning Paths</h1>
-      <p>Student learning paths will be implemented here</p>
+    <div className="container mx-auto px-4 py-6">
+      <LearningPathGenerator />
     </div>
   );
 }
